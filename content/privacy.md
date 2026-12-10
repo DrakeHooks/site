@@ -10,7 +10,7 @@ This notice covers the public website at **drakehooks.com**, including the photo
 
 ## Who is responsible
 
-Drake Hooks, based in North Carolina, United States, operates this site and is responsible for how it uses personal information. To ask a privacy question, exercise a right, or request review of a photograph that identifies you, use [johnhooksbusiness@gmail.com](mailto:johnhooksbusiness@gmail.com). Please do not send sensitive identity documents unless I explain why they are necessary and provide a way to send them securely.
+Drake Hooks operates drakehooks.com and is the controller responsible for the processing of personal data described in this notice. To ask a privacy question, exercise a right, or request review of a photograph that identifies you, use [johnhooksbusiness@gmail.com](mailto:johnhooksbusiness@gmail.com). Please do not send sensitive identity documents unless I explain why they are necessary and provide a way to send them securely.
 
 ## What is processed and why
 
@@ -33,7 +33,7 @@ On the [planter project page](/aprilsveryown/), choose **Keep off** to decline e
 
 [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) hosts the public site and handles hosting and security data. [UNPKG](https://unpkg.com/) delivers the optional viewer libraries through the [Cloudflare](https://www.cloudflare.com/privacypolicy/) network only if you enable the viewer. If you email me, [Google](https://policies.google.com/privacy) provides the Gmail inbox used for the site, and your own email provider may also handle the message. I do not give site visitor data to advertisers. Information may also be disclosed if required by law.
 
-I operate the site from the United States, and providers may process information there or in other countries. Privacy laws in those countries may differ from yours. GitHub, Google, and Cloudflare describe the international transfer mechanisms they use in their privacy notices linked above. These mechanisms may include adequacy frameworks and standard contractual clauses, depending on the provider and the transfer. Contact me using the address above for information about safeguards relevant to your data.
+Service providers may process personal data in the United States and other countries. Privacy laws in those countries may differ from yours. GitHub, Google, and Cloudflare describe the international transfer mechanisms they use in their privacy notices linked above. These mechanisms may include adequacy frameworks and standard contractual clauses, depending on the provider and the transfer. Contact me using the address above for information about safeguards relevant to your data.
 
 ## How long information is kept
 
