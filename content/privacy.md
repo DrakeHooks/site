@@ -6,7 +6,7 @@ description: "How drakehooks.com handles visitor data and optional third-party c
 lastmod: 2026-12-10
 ---
 
-This notice covers the public website at **drakehooks.com**, including the photo archive, birds, and project pages. It does not cover separate sites you reach by following links, including the external blog, streaming services, and social profiles.
+This notice covers the home, Links, Blog, Books, and Credits pages on **drakehooks.com**, as well as the [photo archive](/archive/) and [planter project](/aprilsveryown/). It does not cover separate sites you reach by following links, including the external blog, streaming services, and social profiles.
 
 ## Who is responsible
 
