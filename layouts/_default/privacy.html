@@ -31,8 +31,22 @@
       font-size: .9rem;
       line-height: normal;
     }
-    .nav a { color: inherit; text-decoration: none; margin-bottom: 1rem; }
+    .nav a {
+      color: inherit;
+      text-decoration: none;
+      margin-bottom: 1rem;
+      -webkit-tap-highlight-color: transparent;
+    }
     .nav a:hover { color: #333; }
+    .nav .site-logo {
+      position: absolute;
+      top: -.375rem;
+      left: 1rem;
+      width: 26px;
+      height: 26px;
+      margin: 0;
+    }
+    .site-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
 
     main {
       box-sizing: border-box;
@@ -61,8 +75,12 @@
 </head>
 <body>
   <nav class="nav" aria-label="Site navigation">
-    <a href="{{ "/" | relURL }}">home</a>
-    <a href="{{ "/links" | relURL }}">links</a>
+    <a class="site-logo" href="{{ "/" | relURL }}" aria-label="Home">
+      <img src="{{ "/drawing.svg" | relURL }}" alt="" width="26" height="26">
+    </a>
+    <a href="{{ "/links" | relURL }}" aria-label="Links">+</a>
+    <a href="{{ "/blog" | relURL }}" aria-label="Blog">+</a>
+    <a href="{{ "/archive/" | relURL }}">archive</a>
   </nav>
   <main>
     <h1>privacy</h1>
