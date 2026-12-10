@@ -10,7 +10,7 @@ This notice covers the public website at **drakehooks.com**, including the photo
 
 ## Who is responsible
 
-Drake Hooks, based in North Carolina, United States, operates this site and is responsible for how it uses personal information. To ask a privacy question, exercise a right, or request review of a photograph that identifies you, use **[privacy contact to be confirmed before publication]**. Please do not send sensitive identity documents unless I explain why they are necessary and provide a way to send them securely.
+Drake Hooks, based in North Carolina, United States, operates this site and is responsible for how it uses personal information. To ask a privacy question, exercise a right, or request review of a photograph that identifies you, use [johnhooksbusiness@gmail.com](mailto:johnhooksbusiness@gmail.com). Please do not send sensitive identity documents unless I explain why they are necessary and provide a way to send them securely.
 
 ## What is processed and why
 
